@@ -5090,21 +5090,12 @@ img[loading="lazy"] {
 }
 
 /* Bespoke Project Viewport Ambient Lighting */
-#project-ola-partner .projects-img-container {
-  background: radial-gradient(circle at 50% 50%, #FFFDF2 0%, #FAF1D8 58%, #EAE0C5 100%);
-}
-
 #project-indigo .projects-img-container {
   background: radial-gradient(circle at 50% 50%, #F8FAFF 0%, #E9EFFB 58%, #D5E1F6 100%);
 }
 
 #project-challan .projects-img-container {
   background: radial-gradient(circle at 50% 50%, #F5FBF8 0%, #E4F5EC 58%, #CCE9DC 100%);
-}
-
-#project-ai-podcasts .projects-img-container,
-#project-whizhack .projects-img-container {
-  background: radial-gradient(circle at 50% 45%, #0B192C 0%, #06101E 62%, #02070F 100%);
 }
 
 .projects-card-img {
@@ -5128,74 +5119,6 @@ img[loading="lazy"] {
   filter: drop-shadow(0 14px 26px rgba(26, 26, 23, 0.16)) drop-shadow(0 26px 46px rgba(26, 26, 23, 0.22));
 }
 
-#project-ai-podcasts .projects-card-img {
-  border-radius: 10px;
-  border: 1.5px solid rgba(255, 255, 255, 0.22);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
-  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.65)) drop-shadow(0 22px 42px rgba(56, 189, 248, 0.25));
-}
-
-#project-friendly-hr .projects-img-container,
-[data-theme="dark"] #project-friendly-hr .projects-img-container {
-  padding: clamp(6px, 1vw, 12px) !important;
-  background: #FFFFFF !important;
-}
-
-#project-friendly-hr .projects-card-img {
-  width: 100% !important;
-  height: 100% !important;
-  max-width: 100% !important;
-  max-height: 100% !important;
-  object-fit: contain !important;
-  object-position: center center !important;
-  border-radius: 0 !important;
-  border: none !important;
-  box-shadow: none !important;
-  filter: none !important;
-  image-rendering: high-quality;
-}
-
-#project-friendly-hr:hover .projects-card-img {
-  transform: scale(1.03) !important;
-  filter: none !important;
-}
-
-.archive-card[data-project="whizhack"] .archive-card-thumb {
-  background: radial-gradient(circle at 50% 45%, #0B192C 0%, #06101E 62%, #02070F 100%);
-  padding: 12px;
-}
-
-.archive-card[data-project="whizhack"] .archive-card-thumb img {
-  object-fit: contain;
-  object-position: center center;
-  image-rendering: high-quality;
-}
-
-#project-whizhack .projects-card-img {
-  width: 100%;
-  height: 100%;
-  max-width: 96%;
-  max-height: 96%;
-  object-fit: contain;
-  object-position: center center;
-  border-radius: 0;
-  border: none;
-  box-shadow: none;
-  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.7)) drop-shadow(0 22px 44px rgba(56, 189, 248, 0.22));
-  image-rendering: high-quality;
-}
-
-#project-ai-podcasts:hover .projects-card-img {
-  transform: scale(1.035) translateY(-4px);
-  border-color: rgba(255, 255, 255, 0.4);
-  filter: drop-shadow(0 16px 30px rgba(0, 0, 0, 0.75)) drop-shadow(0 28px 52px rgba(56, 189, 248, 0.38));
-}
-
-#project-whizhack:hover .projects-card-img {
-  transform: scale(1.035) translateY(-4px);
-  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.8)) drop-shadow(0 28px 54px rgba(56, 189, 248, 0.35));
-}
-
 #project-indigo .projects-card-img {
   border-radius: 12px;
   border: 2px solid var(--ink, #1A1A17);
@@ -5207,33 +5130,21 @@ img[loading="lazy"] {
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
 }
 
-/* Ola Partner Project: Edge-to-Edge Real Viewport Preview */
-#project-ola-partner .projects-img-container {
-  padding: 0 !important;
-  background: #0B111A;
-}
-
-#project-ola-partner .projects-card-img {
-  width: 100% !important;
-  height: 100% !important;
-  max-width: 100% !important;
-  max-height: 100% !important;
-  object-fit: cover !important;
-  object-position: top left !important;
-  border-radius: 0 !important;
-  border: none !important;
-  box-shadow: none !important;
-  filter: none !important;
-}
-
-/* TriLayer Project: Pixel-Perfect Original Resolution Studio Mockup */
+/* Studio Mockups (TriLayer & friendly HR): unified pixel-perfect contain framing */
 #project-trilayer .projects-img-container,
 [data-theme="dark"] #project-trilayer .projects-img-container {
   padding: 0 !important;
   background: #FFFFFF !important;
 }
 
-#project-trilayer .projects-card-img {
+#project-friendly-hr .projects-img-container,
+[data-theme="dark"] #project-friendly-hr .projects-img-container {
+  padding: clamp(6px, 1vw, 12px) !important;
+  background: #FFFFFF !important;
+}
+
+#project-trilayer .projects-card-img,
+#project-friendly-hr .projects-card-img {
   width: 100% !important;
   height: 100% !important;
   max-width: 100% !important;
@@ -5246,6 +5157,19 @@ img[loading="lazy"] {
   box-shadow: none !important;
   filter: none !important;
   image-rendering: high-quality;
+}
+
+#project-trilayer:hover .projects-card-img,
+#project-friendly-hr:hover .projects-card-img,
+[data-theme="dark"] #project-trilayer:hover .projects-card-img,
+[data-theme="dark"] #project-friendly-hr:hover .projects-card-img {
+  transform: scale(1.03) !important;
+  filter: none !important;
+}
+
+[data-theme="dark"] #project-trilayer .projects-card-img,
+[data-theme="dark"] #project-friendly-hr .projects-card-img {
+  filter: none !important;
 }
 
 #project-trilayer .projects-card-video {
@@ -5269,22 +5193,16 @@ img[loading="lazy"] {
   opacity: 1;
 }
 
-#project-trilayer:hover .projects-card-img,
-#project-ola-partner:hover .projects-card-img {
-  transform: scale(1.03) !important;
-  filter: none !important;
+/* Archive WhizHack: unclipped transparent tablet framing */
+.archive-card[data-project="whizhack"] .archive-card-thumb {
+  background: radial-gradient(circle at 50% 45%, #0B192C 0%, #06101E 62%, #02070F 100%);
+  padding: 12px;
 }
 
-[data-theme="dark"] #project-ola-partner .projects-img-container {
-  background: #0B111A !important;
-  padding: 0 !important;
-}
-
-[data-theme="dark"] #project-trilayer .projects-card-img,
-[data-theme="dark"] #project-trilayer:hover .projects-card-img,
-[data-theme="dark"] #project-ola-partner .projects-card-img,
-[data-theme="dark"] #project-ola-partner:hover .projects-card-img {
-  filter: none !important;
+.archive-card[data-project="whizhack"] .archive-card-thumb img {
+  object-fit: contain;
+  object-position: center center;
+  image-rendering: high-quality;
 }
 
 /* Floating In-Canvas Format & Platform Badge */
@@ -6096,13 +6014,22 @@ img[loading="lazy"] {
   transform: scale(1.04);
 }
 
-/* BMW France: iPad mockup tilted — contain on light grey ambient bg */
-[aria-label*="BMW France"] .secondary-card-thumb {
-  background: #C8C8C8;
+/* Secondary Project Cards (BMW France & MINI Poland): unified pixel-perfect contain framing */
+[aria-label*="BMW France"] .secondary-card-thumb,
+[aria-label*="MINI Poland"] .secondary-card-thumb {
   border-bottom: none;
 }
 
-[aria-label*="BMW France"] .secondary-card-thumb img {
+[aria-label*="BMW France"] .secondary-card-thumb {
+  background: #C8C8C8;
+}
+
+[aria-label*="MINI Poland"] .secondary-card-thumb {
+  background: #f0ede8;
+}
+
+[aria-label*="BMW France"] .secondary-card-thumb img,
+[aria-label*="MINI Poland"] .secondary-card-thumb img {
   object-fit: contain;
   object-position: center center;
   image-rendering: high-quality;
@@ -6110,22 +6037,7 @@ img[loading="lazy"] {
   height: 100%;
 }
 
-[aria-label*="BMW France"]:hover .secondary-card-thumb img {
-  transform: scale(1.03);
-}
-
-/* MINI Poland: tablet mockup — transparent RGBA PNG, pixel-perfect framing */
-[aria-label*="MINI Poland"] .secondary-card-thumb {
-  background: #f0ede8;
-  border-bottom: none;
-}
-
-[aria-label*="MINI Poland"] .secondary-card-thumb img {
-  object-fit: contain;
-  object-position: center center;
-  image-rendering: high-quality;
-}
-
+[aria-label*="BMW France"]:hover .secondary-card-thumb img,
 [aria-label*="MINI Poland"]:hover .secondary-card-thumb img {
   transform: scale(1.03);
 }
@@ -7006,21 +6918,12 @@ img[loading="lazy"] {
   background: radial-gradient(circle at 50% 45%, #24241F 0%, #161612 65%, #0E0E0B 100%) !important;
 }
 
-[data-theme="dark"] #project-ola-partner .projects-img-container {
-  background: radial-gradient(circle at 50% 50%, #2A2415 0%, #1A160D 62%, #0E0C07 100%) !important;
-}
-
 [data-theme="dark"] #project-indigo .projects-img-container {
   background: radial-gradient(circle at 50% 50%, #161D32 0%, #0F1321 62%, #090C14 100%) !important;
 }
 
 [data-theme="dark"] #project-challan .projects-img-container {
   background: radial-gradient(circle at 50% 50%, #14251D 0%, #0D1A14 62%, #07100C 100%) !important;
-}
-
-[data-theme="dark"] #project-ai-podcasts .projects-img-container,
-[data-theme="dark"] #project-whizhack .projects-img-container {
-  background: radial-gradient(circle at 50% 45%, #0B192C 0%, #06101E 62%, #02070F 100%) !important;
 }
 
 [data-theme="dark"] .browser-status--cyber {
@@ -8955,7 +8858,6 @@ img[loading="lazy"] {
   font-weight: 700 !important;
   color: var(--blue) !important;
   line-height: 1.4 !important;
-}
 }
 
 .edu-flex-wrap .edu-sep {
