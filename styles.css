@@ -19,6 +19,20 @@
 }
 
 @font-face {
+  font-family: "Plus Jakarta Sans:Bold";
+  src: url("https://static.figma.com/font/PlusJakartaSans_wght__2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "JetBrains Mono:ExtraBold";
+  src: url("https://static.figma.com/font/JetBrainsMono_wght__1") format("woff2");
+  font-style: normal;
+  font-weight: 800;
+}
+
+@font-face {
   font-family: "Plus Jakarta Sans:SemiBold";
   src: url("https://static.figma.com/font/PlusJakartaSans_wght__2") format("woff2");
   font-style: normal;
@@ -10121,5 +10135,115 @@ img[loading="lazy"] {
   #projects-grid-area #project-indigo .projects-card-img,
   #projects-grid-area #project-friendly-hr .projects-card-img {
     object-fit: cover !important;
+  }
+}
+
+/* Figma 120:826 — automotive client-work showcase */
+.projects-secondary-strip {
+  padding: 36px;
+}
+
+.projects-secondary-strip .secondary-badge,
+.projects-secondary-strip .secondary-heading,
+.projects-secondary-strip .secondary-card-title,
+.projects-secondary-strip .projects-behance-btn {
+  font-family: "Space Grotesk:Bold", "Space Grotesk", sans-serif;
+  font-variation-settings: normal;
+}
+
+.projects-secondary-strip .secondary-subline,
+.projects-secondary-strip .secondary-year,
+.projects-secondary-strip .secondary-card-desc {
+  font-family: "Plus Jakarta Sans:Regular", "Plus Jakarta Sans", sans-serif;
+  font-variation-settings: normal;
+}
+
+.projects-secondary-strip .secondary-chip,
+.projects-secondary-strip .secondary-spec-tag,
+.projects-secondary-strip .secondary-card-link {
+  font-family: "Plus Jakarta Sans:Bold", "Plus Jakarta Sans", sans-serif;
+  font-variation-settings: normal;
+}
+
+.projects-secondary-strip .secondary-status-pill {
+  font-family: "JetBrains Mono:ExtraBold", "JetBrains Mono", monospace;
+  font-variation-settings: normal;
+}
+
+.projects-secondary-strip .secondary-heading {
+  font-size: 25.6px;
+  line-height: 28.16px;
+  letter-spacing: -0.768px;
+}
+
+.projects-secondary-strip .secondary-browser-bar {
+  justify-content: flex-start;
+}
+
+.projects-secondary-strip .secondary-card-content {
+  padding: 12px 16px;
+}
+
+.projects-secondary-strip .secondary-card-title {
+  line-height: 16.5px;
+  letter-spacing: -0.45px;
+}
+
+.projects-secondary-strip .secondary-card-desc {
+  line-height: 18.85px;
+}
+
+.projects-secondary-strip .secondary-card-link i {
+  display: none;
+}
+
+.projects-secondary-strip .secondary-card:hover {
+  transform: none;
+  box-shadow: 4px 4px 0 #141412;
+}
+
+.projects-secondary-strip .secondary-card:hover .secondary-card-thumb img {
+  transform: none;
+}
+
+@media (min-width: 768px) {
+  .projects-secondary-strip .projects-secondary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projects-secondary-strip .secondary-card {
+    height: 464.45px;
+  }
+
+  .projects-secondary-strip .secondary-card-thumb {
+    height: 234.844px;
+    aspect-ratio: auto;
+  }
+
+  .projects-secondary-strip [aria-label*="BMW France"] .secondary-card-thumb img {
+    object-fit: cover;
+  }
+
+  .projects-secondary-strip [aria-label*="MINI Poland"] .secondary-card-thumb img {
+    width: 100%;
+    height: 134.94%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center top;
+  }
+}
+
+@media (max-width: 767px) {
+  .projects-secondary-strip {
+    padding: 24px 20px;
+  }
+
+  .projects-secondary-strip .secondary-heading {
+    font-size: clamp(21px, 6vw, 25.6px);
+    white-space: normal;
+  }
+
+  .projects-secondary-strip .secondary-card-thumb img {
+    object-fit: cover;
   }
 }
