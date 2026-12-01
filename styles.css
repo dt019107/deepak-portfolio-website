@@ -10247,3 +10247,13 @@ img[loading="lazy"] {
     object-fit: cover;
   }
 }
+
+/* Figma 103:30 — exact TriLayer preview image geometry */
+#projects-grid-area #project-trilayer .projects-card-img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: fill !important;
+  object-position: center bottom !important;
+}
