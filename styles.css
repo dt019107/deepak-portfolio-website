@@ -4,6 +4,34 @@
    This file: component & layout styles
    ============================================== */
 
+@font-face {
+  font-family: "Font Awesome 6 Free:Solid";
+  src: url("https://static.figma.com/font/Font%20Awesome%206%20Free-Solid-900_2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans:Regular";
+  src: url("https://static.figma.com/font/PlusJakartaSans_wght__2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans:SemiBold";
+  src: url("https://static.figma.com/font/PlusJakartaSans_wght__2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Space Grotesk:Bold";
+  src: url("https://static.figma.com/font/SpaceGrotesk_wght__1") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+}
+
 /* ── 1. LEGACY VARIABLE ALIASES ── */
 /* Map old cobalt/tangerine names to new tokens for compat */
 :root {
@@ -9935,5 +9963,163 @@ img[loading="lazy"] {
 
   .archive-metric-lbl {
     margin-top: 0;
+  }
+}
+
+/* Figma 103:298 — simplified featured case-study cards */
+#projects-grid-area {
+  gap: 36px;
+}
+
+#projects-grid-area .projects-card {
+  border-radius: 20px;
+  border-width: 3px;
+  box-shadow: 6px 6px 0 #1A1A17;
+}
+
+#projects-grid-area .projects-browser-chrome {
+  height: 46px;
+  min-height: 46px;
+  padding: 0;
+  background: #F3EFE8;
+}
+
+#projects-grid-area .projects-card-body {
+  gap: 16px;
+  padding: 24px;
+}
+
+#projects-grid-area .projects-card-header {
+  min-height: 48px;
+  align-items: flex-start;
+}
+
+#projects-grid-area .projects-stamp-num,
+#projects-grid-area .projects-card-title,
+#projects-grid-area .projects-tag,
+#projects-grid-area .projects-stat-cell .stat-number,
+#projects-grid-area .projects-stat-cell .stat-label,
+#projects-grid-area .projects-scope-label,
+#projects-grid-area .projects-card-cta .cta-label,
+#projects-grid-area .projects-card-cta-btn .cta-label {
+  font-family: "Space Grotesk:Bold", "Space Grotesk", sans-serif;
+  font-variation-settings: normal;
+}
+
+#projects-grid-area .projects-card-desc {
+  font-family: "Plus Jakarta Sans:Regular", "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  line-height: 21px;
+  font-variation-settings: normal;
+}
+
+#projects-grid-area .projects-scope-val {
+  font-family: "Plus Jakarta Sans:SemiBold", "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16.8px;
+  font-variation-settings: normal;
+}
+
+#projects-grid-area .projects-card-title {
+  font-size: 21.6px;
+  line-height: 26.352px;
+  letter-spacing: -0.648px;
+}
+
+#projects-grid-area .projects-scope-strip,
+#projects-grid-area .projects-stat-row {
+  border-radius: 14px;
+}
+
+#projects-grid-area .projects-stat-cell .stat-number {
+  font-size: 19.52px;
+  line-height: 22.448px;
+  white-space: nowrap;
+}
+
+#projects-grid-area .projects-card:hover {
+  transform: none;
+  box-shadow: 6px 6px 0 #1A1A17;
+}
+
+#projects-grid-area .projects-card:hover .projects-card-img {
+  transform: none !important;
+  filter: inherit !important;
+}
+
+@media (min-width: 992px) {
+  #projects-grid-area .projects-card .projects-card-link {
+    grid-template-columns: 51.6% 48.4%;
+  }
+
+  #projects-grid-area #project-trilayer,
+  #projects-grid-area #project-indigo {
+    height: 455px;
+  }
+
+  #projects-grid-area #project-challan {
+    height: 438px;
+  }
+
+  #projects-grid-area #project-friendly-hr {
+    height: 481px;
+  }
+
+  #projects-grid-area .projects-card .projects-img-container {
+    height: calc(100% - 46px);
+  }
+
+  #projects-grid-area #project-trilayer .projects-img-container {
+    padding: 0 !important;
+  }
+
+  #projects-grid-area #project-trilayer .projects-card-img {
+    object-fit: cover !important;
+  }
+
+  #projects-grid-area #project-indigo .projects-img-container,
+  #projects-grid-area #project-challan .projects-img-container {
+    padding: 16px;
+  }
+
+  #projects-grid-area #project-indigo .projects-card-img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+  }
+
+  #projects-grid-area #project-challan .projects-card-img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+  }
+
+  #projects-grid-area #project-friendly-hr .projects-img-container {
+    padding: 12px !important;
+  }
+
+  #projects-grid-area #project-friendly-hr .projects-card-img {
+    object-fit: cover !important;
+  }
+}
+
+@media (max-width: 991px) {
+  #projects-grid-area .projects-card-preview {
+    min-height: 0;
+  }
+
+  #projects-grid-area .projects-img-container {
+    max-height: none;
+    aspect-ratio: 16 / 10;
+  }
+
+  #projects-grid-area #project-trilayer .projects-card-img,
+  #projects-grid-area #project-indigo .projects-card-img,
+  #projects-grid-area #project-friendly-hr .projects-card-img {
+    object-fit: cover !important;
   }
 }
