@@ -10248,12 +10248,12 @@ img[loading="lazy"] {
   }
 }
 
-/* Figma 103:30 — exact TriLayer preview image geometry */
+/* Figma 103:298 — exact TriLayer video and poster geometry */
 #projects-grid-area #project-trilayer .projects-card-img {
   width: 100% !important;
   height: 100% !important;
   max-width: none !important;
   max-height: none !important;
-  object-fit: fill !important;
-  object-position: center bottom !important;
+  object-fit: cover !important;
+  object-position: center center !important;
 }
