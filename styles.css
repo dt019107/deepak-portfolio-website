@@ -4859,10 +4859,9 @@ html {
   }
 }
 
-/* ── CONTENT VISIBILITY PERFORMANCE HINT — extended ── */
+/* ── CONTENT VISIBILITY: disabled on .section to prevent faded/blank scroll jumps ── */
 .section {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 600px;
+  content-visibility: visible;
 }
 
 /* ── SCROLL SNAP for mobile (optional, smoother section scroll) ── */
@@ -10128,7 +10127,7 @@ img[loading="lazy"] {
   }
 
   #projects-grid-area #project-trilayer .projects-card-img {
-    object-fit: cover !important;
+    object-fit: contain !important;
   }
 
   #projects-grid-area #project-indigo .projects-img-container,
@@ -10157,7 +10156,7 @@ img[loading="lazy"] {
   }
 
   #projects-grid-area #project-friendly-hr .projects-card-img {
-    object-fit: cover !important;
+    object-fit: contain !important;
   }
 }
 
@@ -10172,8 +10171,11 @@ img[loading="lazy"] {
   }
 
   #projects-grid-area #project-trilayer .projects-card-img,
-  #projects-grid-area #project-indigo .projects-card-img,
   #projects-grid-area #project-friendly-hr .projects-card-img {
+    object-fit: contain !important;
+  }
+
+  #projects-grid-area #project-indigo .projects-card-img {
     object-fit: cover !important;
   }
 }
@@ -10288,9 +10290,9 @@ img[loading="lazy"] {
   }
 }
 
-/* Figma 136:2200 — dimmed ACE AEM featured-project frame */
+/* Crisp full-opacity featured-project grid & typography */
 #projects-grid-area {
-  opacity: 0.1;
+  opacity: 1;
 }
 
 #projects-grid-area .projects-card-body {
@@ -10325,18 +10327,12 @@ img[loading="lazy"] {
   letter-spacing: 0.24px;
 }
 
+/* Exact ACE AEM UI Kit uncropped preview geometry */
 #projects-grid-area #project-trilayer .projects-card-img {
-  width: 135.18% !important;
+  width: 100% !important;
   height: 100% !important;
   max-width: none !important;
   max-height: none !important;
-  object-fit: fill !important;
-  object-position: left center !important;
-  transform: translateX(-0.02%) !important;
-}
-
-@media (min-width: 992px) {
-  #projects-grid-area .projects-card .projects-card-link {
-    grid-template-columns: 51.28% 48.72%;
-  }
+  object-fit: contain !important;
+  object-position: center center !important;
 }

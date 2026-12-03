@@ -315,7 +315,8 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
-    document.querySelectorAll('.reveal-el').forEach(el => revealObserver.observe(el));
+    document.querySelectorAll('#projects .reveal-el').forEach(el => el.classList.add('revealed'));
+    document.querySelectorAll('.reveal-el:not(#projects .reveal-el)').forEach(el => revealObserver.observe(el));
   } else {
     document.querySelectorAll('.reveal-el').forEach(el => {
       el.style.opacity = '1';
