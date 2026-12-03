@@ -967,25 +967,25 @@ document.addEventListener('DOMContentLoaded', () => {
    */
   const PORTFOLIO_PROJECTS = [
     {
-      id: 'trilayer-design-system',
+      id: 'ace-aem-ui-kit',
       number: '01',
       tier: 'selected', // 'selected' | 'more-product' | 'visual'
       category: 'product', // 'product' | 'web' | 'visual'
       type: 'Production Design System',
-      title: 'TriLayer: Enterprise Multi-Tier Design System',
-      problem: 'Enterprise teams battle design debt and token drift when scaling UI components across Figma and distributed frontends.',
-      role: 'Lead Design Architect',
+      title: 'ACE AEM UI Kit: Design System',
+      problem: 'Foundations and AEM component system covering layout, sizes, typography, colors, navigation, and cards across 9 Figma canvases.',
+      role: 'Design System Architect',
       duration: '4 weeks',
-      platform: 'Figma Variables & Web Tokens',
+      platform: 'AEM & Figma UI Kit',
       year: '2026',
-      proof: 'Architected a 3-layer token cascade (Primitives, Semantics, Components) syncing W3C DTCG specs with zero-build CSS and 8 tonal palettes.',
-      metric: '3-Layer Cascade • 8 Palettes • 100% Sync',
-      cta: 'See Live Design System',
-      link: 'https://dt019107.github.io/trilayer-design-system/#/',
+      proof: 'Structured 6 core foundations (Cover, Sizes & Icons, Colors, Typography, AEM Logo, Padding & Layout) and reusable AEM components.',
+      metric: '9 Canvases • 6 Foundations • AEM Ready',
+      cta: 'Explore Live Design System',
+      link: 'https://dt019107.github.io/https-github.com-your-username-ace-aem-ui-kit/',
       isExternal: true,
       colorScheme: 'indigo',
-      imageFallback: 'trilayer_preview.jpg?v=3',
-      imageAlt: 'TriLayer: Enterprise Multi-Tier Design System & Token Architecture Preview',
+      imageFallback: 'ace_aem_preview.png?v=1',
+      imageAlt: 'ACE AEM UI Kit: Design System & AEM Component Architecture Preview',
       tilt: '-0.6deg',
       isLead: true
     },
