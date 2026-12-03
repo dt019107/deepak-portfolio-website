@@ -10288,12 +10288,55 @@ img[loading="lazy"] {
   }
 }
 
-/* Figma 103:298 — exact TriLayer video and poster geometry */
+/* Figma 136:2200 — dimmed ACE AEM featured-project frame */
+#projects-grid-area {
+  opacity: 0.1;
+}
+
+#projects-grid-area .projects-card-body {
+  flex: 1;
+}
+
+#projects-grid-area .projects-stamp-num {
+  font-size: 14px;
+  line-height: 23.1px;
+  letter-spacing: 0.56px;
+}
+
+#projects-grid-area .projects-tag {
+  font-size: 12px;
+  line-height: 15.6px;
+  letter-spacing: 0.24px;
+}
+
+#projects-grid-area .projects-scope-label,
+#projects-grid-area .projects-scope-val {
+  font-size: 12px;
+  line-height: 16.8px;
+}
+
+#projects-grid-area .projects-scope-label {
+  letter-spacing: 0.72px;
+}
+
+#projects-grid-area .projects-stat-cell .stat-label {
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.24px;
+}
+
 #projects-grid-area #project-trilayer .projects-card-img {
-  width: 100% !important;
+  width: 135.18% !important;
   height: 100% !important;
   max-width: none !important;
   max-height: none !important;
-  object-fit: cover !important;
-  object-position: center center !important;
+  object-fit: fill !important;
+  object-position: left center !important;
+  transform: translateX(-0.02%) !important;
+}
+
+@media (min-width: 992px) {
+  #projects-grid-area .projects-card .projects-card-link {
+    grid-template-columns: 51.28% 48.72%;
+  }
 }
