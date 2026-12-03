@@ -3313,8 +3313,10 @@ img {
 .hero-client-pill {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 8px 18px 8px 12px;
+  justify-content: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 18px 0 12px;
   background: var(--white, #FFFFFF);
   border: 1.5px solid var(--ink, #141412);
   border-radius: var(--radius-full, 9999px);
@@ -3331,7 +3333,7 @@ img {
 }
 
 .hero-client-pill--serviceplan {
-  padding: 11px 20px;
+  padding: 0 18px;
 }
 
 .hero-client-icon {
@@ -3339,33 +3341,35 @@ img {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  height: 28px;
 }
 
 .hero-client-icon--bmw img {
-  width: 36px;
-  height: 36px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   object-fit: cover;
   display: block;
 }
 
 .hero-client-icon--mini img {
-  width: 48px;
-  height: 48px;
+  width: 36px;
+  height: 28px;
   object-fit: contain;
   display: block;
 }
 
 .hero-client-icon--gads img {
-  width: 32px;
-  height: 32px;
+  width: 26px;
+  height: 26px;
   object-fit: contain;
   display: block;
 }
 
 .hero-client-icon--serviceplan img {
-  width: 168px;
+  width: auto;
   height: 18px;
+  max-width: 148px;
   object-fit: contain;
   display: block;
 }
@@ -8164,32 +8168,34 @@ img {
   }
 
   .hero-client-pill {
-    padding: 6px 14px 6px 10px;
-    gap: 9px;
+    height: 42px;
+    padding: 0 14px 0 10px;
+    gap: 8px;
   }
 
   .hero-client-pill--serviceplan {
-    padding: 8px 14px;
+    padding: 0 14px;
   }
 
   .hero-client-icon--bmw img {
-    width: 30px;
-    height: 30px;
+    width: 24px;
+    height: 24px;
   }
 
   .hero-client-icon--mini img {
-    width: 38px;
-    height: 38px;
+    width: 30px;
+    height: 24px;
   }
 
   .hero-client-icon--gads img {
-    width: 26px;
-    height: 26px;
+    width: 22px;
+    height: 22px;
   }
 
   .hero-client-icon--serviceplan img {
-    width: 140px;
+    width: auto;
     height: 15px;
+    max-width: 126px;
   }
 
   .hero-client-name {
