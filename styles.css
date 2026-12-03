@@ -1622,12 +1622,18 @@ img {
   padding: 13px 16px;
   color: var(--ink-900);
   font-family: var(--font-body);
-  font-size: 0.9rem;
-  outline: none;
+  font-size: 14px;
   resize: vertical;
   transition: border-color var(--ease), box-shadow var(--ease);
   -webkit-appearance: none;
   appearance: none;
+}
+
+.form-group input:focus-visible,
+.form-group select:focus-visible,
+.form-group textarea:focus-visible {
+  outline: 3px solid var(--blue, #0C38DF);
+  outline-offset: 2px;
 }
 
 .form-group input::placeholder,

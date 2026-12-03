@@ -1624,7 +1624,7 @@ document.addEventListener('DOMContentLoaded', () => {
       filterPills.forEach(p => {
         const isActive = p === pill;
         p.classList.toggle('is-active', isActive);
-        p.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        p.setAttribute('aria-pressed', isActive ? 'true' : 'false');
       });
 
       let visibleCount = 0;
@@ -1763,7 +1763,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const span = toggleBtn.querySelector('span');
       if (span) {
-        span.textContent = isCollapsed ? 'View All 14 Complete Letters' : 'Hide Complete Letters';
+        span.textContent = isCollapsed ? 'View All 14 Endorsements' : 'Hide Endorsements';
       }
       if (chevron) {
         chevron.style.transform = isCollapsed ? 'rotate(0deg)' : 'rotate(180deg)';
@@ -1780,7 +1780,7 @@ document.addEventListener('DOMContentLoaded', () => {
     filterBtns.forEach(btn => {
       const match = btn.dataset.filter === filter;
       btn.classList.toggle('is-active', match);
-      btn.setAttribute('aria-selected', match ? 'true' : 'false');
+      btn.setAttribute('aria-pressed', match ? 'true' : 'false');
     });
 
     // Filter Bento Items
@@ -1837,7 +1837,7 @@ document.addEventListener('DOMContentLoaded', () => {
     container.classList.add('is-video-ended');
   };
 
-  if (video.ended) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || video.ended) {
     showStaticPreview();
   } else {
     video.addEventListener('ended', showStaticPreview, { once: true });
