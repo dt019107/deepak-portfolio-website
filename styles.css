@@ -6382,22 +6382,34 @@ img[loading="lazy"] {
   margin-top: 12px;
 }
 
-/* ── Centered Sticker Cluster Wall ── */
+/* ── Centered Sticker Cluster Wall (3x3 balanced grid) ── */
 .skills-cluster-wrap {
-  max-width: 760px;
+  max-width: 620px;
   margin: 0 auto;
   padding: 0 16px;
 }
 
 .skills-cluster {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: center;
   gap: 14px 16px;
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+@media (max-width: 540px) {
+  .skills-cluster {
+    gap: 10px 8px;
+  }
+
+  .skills-chip {
+    padding: 10px 10px;
+    font-size: 13px;
+    gap: 6px;
+    justify-content: center;
+  }
 }
 
 /* ── Individual Tool Chip (Pill Sticker) ── */
@@ -7973,8 +7985,8 @@ img[loading="lazy"] {
 .kudos-filter-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 18px;
+  gap: 6px;
+  padding: 9px 13px;
   min-height: 44px;
   border: 2px solid var(--ink);
   border-radius: 9999px;
