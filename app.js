@@ -973,14 +973,14 @@ document.addEventListener('DOMContentLoaded', () => {
       tier: 'selected', // 'selected' | 'more-product' | 'visual'
       category: 'product', // 'product' | 'web' | 'visual'
       type: 'Production Design System',
-      title: 'Siemens Energy: Design System v1.6',
+      title: 'Siemens Energy: Design System',
       problem: 'Web and mobile application guidelines covering foundations, layering, grid, form controls, and dual-theme components.',
       role: 'Design System Architect',
       duration: '4 weeks',
       platform: 'Web & Mobile Guidelines',
       year: '2026',
       proof: 'Documented 7 core foundations (Brand Assets, Layering, Iconography, Grid, Spacing, Color, Typography) with interactive light/dark theme components.',
-      metric: 'v1.6 Spec • 7 Foundations • Web + Mobile',
+      metric: '7 Foundations • Light & Dark • Web & App',
       cta: 'Explore Live Design System',
       link: 'https://dt019107.github.io/siemens-energy-design-system/',
       isExternal: true,

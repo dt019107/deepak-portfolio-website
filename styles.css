@@ -10085,8 +10085,8 @@ img[loading="lazy"] {
 }
 
 #projects-grid-area .projects-stat-cell .stat-number {
-  font-size: 19.52px;
-  line-height: 22.448px;
+  font-size: clamp(15px, 1.45vw, 18px);
+  line-height: 22px;
   white-space: nowrap;
 }
 
