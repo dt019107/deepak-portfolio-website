@@ -968,25 +968,25 @@ document.addEventListener('DOMContentLoaded', () => {
    */
   const PORTFOLIO_PROJECTS = [
     {
-      id: 'ace-aem-ui-kit',
+      id: 'siemens-energy-design-system',
       number: '01',
       tier: 'selected', // 'selected' | 'more-product' | 'visual'
       category: 'product', // 'product' | 'web' | 'visual'
       type: 'Production Design System',
-      title: 'ACE AEM UI Kit: Design System',
-      problem: 'Foundations and AEM component system covering layout, sizes, typography, colors, navigation, and cards across 9 Figma canvases.',
+      title: 'Siemens Energy: Design System v1.6',
+      problem: 'Web and mobile application guidelines covering foundations, layering, grid, form controls, and dual-theme components.',
       role: 'Design System Architect',
       duration: '4 weeks',
-      platform: 'AEM & Figma UI Kit',
+      platform: 'Web & Mobile Guidelines',
       year: '2026',
-      proof: 'Structured 6 core foundations (Cover, Sizes & Icons, Colors, Typography, AEM Logo, Padding & Layout) and reusable AEM components.',
-      metric: '9 Canvases • 6 Foundations • AEM Ready',
+      proof: 'Documented 7 core foundations (Brand Assets, Layering, Iconography, Grid, Spacing, Color, Typography) with interactive light/dark theme components.',
+      metric: 'v1.6 Spec • 7 Foundations • Web + Mobile',
       cta: 'Explore Live Design System',
-      link: 'https://dt019107.github.io/https-github.com-your-username-ace-aem-ui-kit/',
+      link: 'https://dt019107.github.io/siemens-energy-design-system/',
       isExternal: true,
       colorScheme: 'indigo',
-      imageFallback: 'ace_aem_preview.png?v=1',
-      imageAlt: 'ACE AEM UI Kit: Design System & AEM Component Architecture Preview',
+      imageFallback: 'siemens_energy_preview.png?v=1',
+      imageAlt: 'Siemens Energy Design System: Web & Mobile Application Guidelines Preview',
       tilt: '-0.6deg',
       isLead: true
     },
