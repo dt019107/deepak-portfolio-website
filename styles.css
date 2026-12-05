@@ -10106,16 +10106,11 @@ img[loading="lazy"] {
   }
 
   #projects-grid-area #project-trilayer,
-  #projects-grid-area #project-indigo {
-    height: 455px;
-  }
-
-  #projects-grid-area #project-challan {
-    height: 438px;
-  }
-
+  #projects-grid-area #project-indigo,
+  #projects-grid-area #project-challan,
   #projects-grid-area #project-friendly-hr {
-    height: 481px;
+    min-height: 440px;
+    height: auto;
   }
 
   #projects-grid-area .projects-card .projects-img-container {
@@ -10254,7 +10249,8 @@ img[loading="lazy"] {
   }
 
   .projects-secondary-strip .secondary-card {
-    height: 464.45px;
+    min-height: 440px;
+    height: 100%;
   }
 
   .projects-secondary-strip .secondary-card-thumb {
@@ -10335,4 +10331,186 @@ img[loading="lazy"] {
   max-height: none !important;
   object-fit: contain !important;
   object-position: center center !important;
+}
+
+/* ============================================================
+   COMPREHENSIVE RESPONSIVE POLISH (ALL BREAKPOINTS & DEVICES)
+   ============================================================ */
+html,
+body {
+  overflow-x: clip;
+}
+
+.experience-section {
+  overflow-x: clip;
+}
+
+.experience-section .timeline,
+.experience-section .timeline-item,
+.experience-section .tl-right,
+.experience-section .exp-card {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .section {
+    padding: clamp(56px, 7vw, 80px) 0 !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .content {
+    padding: 16px 18px 88px !important;
+  }
+
+  .section {
+    padding: 52px 0 !important;
+  }
+
+  .section-title {
+    margin-bottom: 14px;
+  }
+
+  .section-desc {
+    margin-bottom: 28px;
+    line-height: 1.65;
+  }
+
+  /* Tech Stack / Skills: 2xN balanced grid on mobile with breathing space */
+  .skills-cluster-wrap {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .skills-cluster {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+
+  .skills-chip {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 14px !important;
+    font-size: 14px !important;
+    gap: 8px !important;
+    min-height: 48px;
+  }
+
+  /* Projects & Filter Bars */
+  .projects-filter-bar,
+  .kudos-filter-bar {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+    gap: 8px !important;
+    margin: 18px 0 28px !important;
+  }
+
+  #projects-grid-area {
+    gap: 24px !important;
+  }
+
+  #projects-grid-area .projects-card-body {
+    padding: 20px 18px !important;
+    gap: 14px !important;
+  }
+
+  .projects-secondary-strip {
+    padding: 22px 18px !important;
+    margin-top: 28px !important;
+  }
+
+  .projects-secondary-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  /* Testimonials & Contact */
+  .kudos-bento-wall {
+    gap: 16px !important;
+  }
+
+  .kudos-bento-item {
+    padding: 20px 18px !important;
+  }
+
+  .kudos-center-cta-wrap {
+    margin-top: 24px !important;
+  }
+
+  .kudos-bento-hub-btn--primary {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  /* Experience Timeline: prevent horizontal card overflow on narrow screens */
+  .experience-section .timeline-item {
+    gap: 12px !important;
+  }
+
+  .experience-section .tl-right {
+    flex: 1 1 0%;
+    width: 100%;
+  }
+
+  .experience-section .timeline-item .exp-card {
+    transform: translateY(16px);
+  }
+
+  .experience-section .timeline-item.revealed .exp-card {
+    transform: translateY(0);
+  }
+
+  .experience-section .exp-columns {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  .experience-section .exp-card-header {
+    flex-wrap: wrap !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    padding: 12px 16px 84px !important;
+  }
+
+  .section {
+    padding: 44px 0 !important;
+  }
+
+  .hero-section {
+    padding-bottom: 44px !important;
+  }
+
+  .hero-clients-strip {
+    gap: 10px !important;
+  }
+
+  .hero-client-pill {
+    max-width: 100%;
+  }
+
+  .edu-flex-wrap .edu-card,
+  .cert-card.nb-card {
+    padding: 14px 16px !important;
+  }
+}
+
+@media (max-width: 359px) {
+  .skills-cluster {
+    grid-template-columns: 1fr !important;
+  }
 }
