@@ -982,8 +982,8 @@ document.addEventListener('DOMContentLoaded', () => {
       proof: 'Documented 7 core foundations (Brand Assets, Layering, Iconography, Grid, Spacing, Color, Typography) with interactive light/dark theme components.',
       metric: '7 Foundations • Light & Dark • Web & App',
       cta: 'Explore Live Design System',
-      link: 'https://dt019107.github.io/siemens-energy-design-system/',
-      isExternal: true,
+      link: '#nda-locked',
+      isExternal: false,
       colorScheme: 'indigo',
       imageFallback: 'siemens_energy_preview.png?v=1',
       imageAlt: 'Siemens Energy Design System: Web & Mobile Application Guidelines Preview',
@@ -1844,6 +1844,70 @@ document.addEventListener('DOMContentLoaded', () => {
     video.addEventListener('ended', showStaticPreview, { once: true });
     video.addEventListener('error', showStaticPreview, { once: true });
   }
+})();
+
+// NDA Lock Modal for confidential company projects
+(function initNdaLockModal() {
+  const lockedTriggers = document.querySelectorAll('[data-nda-locked="true"]');
+  if (!lockedTriggers.length) return;
+
+  let backdrop = null;
+  let lastFocused = null;
+
+  function closeModal() {
+    if (!backdrop) return;
+    backdrop.classList.remove('is-open');
+    document.body.style.overflow = '';
+    if (lastFocused && typeof lastFocused.focus === 'function') {
+      lastFocused.focus();
+    }
+  }
+
+  function ensureModal() {
+    if (backdrop) return backdrop;
+    backdrop = document.createElement('div');
+    backdrop.className = 'nda-modal-backdrop';
+    backdrop.setAttribute('role', 'presentation');
+    backdrop.innerHTML = `
+      <div class="nda-modal-card" role="dialog" aria-modal="true" aria-labelledby="nda-modal-title" aria-describedby="nda-modal-desc">
+        <div class="nda-modal-icon" aria-hidden="true">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <h3 id="nda-modal-title" class="nda-modal-title">Project Locked (NDA)</h3>
+        <p id="nda-modal-desc" class="nda-modal-desc">
+          This design system is part of a Non-Disclosure Agreement (NDA) from my previous company and is locked from public access.
+        </p>
+        <button type="button" class="nda-modal-close">
+          Got it
+        </button>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+
+    const closeBtn = backdrop.querySelector('.nda-modal-close');
+    closeBtn.addEventListener('click', closeModal);
+    backdrop.addEventListener('click', (e) => {
+      if (e.target === backdrop) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && backdrop.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
+    return backdrop;
+  }
+
+  lockedTriggers.forEach((trigger) => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      lastFocused = document.activeElement;
+      const modal = ensureModal();
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      const closeBtn = modal.querySelector('.nda-modal-close');
+      if (closeBtn) closeBtn.focus();
+    });
+  });
 })();
 
 
