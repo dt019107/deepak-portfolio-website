@@ -1074,8 +1074,8 @@ document.addEventListener('DOMContentLoaded', () => {
       proof: 'Reusable component architecture aligning brand guidelines with full-funnel conversion velocity.',
       metric: '6 European Markets',
       cta: 'Visit live platform',
-      link: 'https://dt019107.github.io/bmw-website-template/',
-      isExternal: true,
+      link: '#nda-locked',
+      isExternal: false,
       colorScheme: 'blue',
       imageFallback: 'bmw_preview.png',
       imageAlt: 'BMW France Official Website & Digital Experience Architecture Preview',
@@ -1097,8 +1097,8 @@ document.addEventListener('DOMContentLoaded', () => {
       proof: 'High-conversion modular template system adhering to BMW Group design standards and multi-region rollouts.',
       metric: 'National Market Portal',
       cta: 'Visit live platform',
-      link: 'https://dt019107.github.io/mini-poland-website/',
-      isExternal: true,
+      link: '#nda-locked',
+      isExternal: false,
       colorScheme: 'lavender',
       imageFallback: 'mini_preview.png?v=2',
       imageAlt: 'MINI Poland Official Website & Retail Experience Architecture Preview',
@@ -1875,7 +1875,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         <h3 id="nda-modal-title" class="nda-modal-title">Project Locked (NDA)</h3>
         <p id="nda-modal-desc" class="nda-modal-desc">
-          This design system is part of a Non-Disclosure Agreement (NDA) from my previous company and is locked from public access.
+          This project is part of a Non-Disclosure Agreement (NDA) from my previous company and is locked from public access.
         </p>
         <button type="button" class="nda-modal-close">
           Got it
