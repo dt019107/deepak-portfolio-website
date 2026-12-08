@@ -8511,6 +8511,7 @@ img[loading="lazy"] {
 
 [data-theme="dark"] .kudos-bento-avatar {
   border-color: #FAF7F2 !important;
+  color: #111111;
 }
 
 [data-theme="dark"] .kudos-bento-author-row {
