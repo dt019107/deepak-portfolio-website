@@ -204,21 +204,12 @@
   --card: #171724;
 }
 
-/* ── Clean Dark Architectural Dot Matrix Background ── */
+/* ── Clean Dark Background (solid surface for contrast conformance) ── */
 [data-theme="dark"] body {
   background-color: #0E0E0C !important;
-  background-image:
-    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.04) 1.2px, transparent 1.2px) !important;
-  background-size: 32px 32px !important;
-  background-attachment: fixed !important;
+  background-image: none !important;
+  background-attachment: scroll !important;
   color: #FAF8F5 !important;
-}
-
-/* ── Tactile Frosted Grain Texture ── */
-[data-theme="dark"] body::before {
-  opacity: 0.045;
-  mix-blend-mode: overlay;
-  filter: brightness(1.25) contrast(1.2);
 }
 
 /* ── Typography Contrast in Dark Mode ── */
