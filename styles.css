@@ -8869,7 +8869,20 @@ img[loading="lazy"] {
 }
 
 .edu-heading-row {
-  margin-bottom: 10px !important;
+  margin-bottom: 16px !important;
+}
+
+.edu-section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0;
+}
+
+[data-theme="dark"] .edu-section-heading {
+  color: #FAF8F5;
 }
 
 .subheading-tag {
@@ -8966,13 +8979,13 @@ img[loading="lazy"] {
 .certs-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 10px !important;
+  gap: 16px !important;
   margin-top: 0 !important;
 }
 
 .cert-card.nb-card {
-  padding: 8px 10px !important;
-  gap: 10px !important;
+  padding: 14px 16px !important;
+  gap: 12px !important;
   border-width: 2px !important;
   border-radius: var(--radius-md, 10px) !important;
   box-shadow: 2.5px 2.5px 0 var(--ink) !important;
@@ -10589,4 +10602,31 @@ body {
   color: #111111;
   background: #F4F4F6;
   border-color: #F4F4F6;
+}
+
+/* Usability & Hierarchy Polish */
+.experience-section .exp-summary-text {
+  margin-bottom: 18px;
+}
+
+.experience-section .exp-columns {
+  gap: 24px;
+  margin-bottom: 18px;
+}
+
+.experience-section .exp-bullets {
+  gap: 10px;
+}
+
+.footer-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (min-width: 992px) {
+  #hero-project-cluster {
+    margin-top: 20px;
+  }
 }
