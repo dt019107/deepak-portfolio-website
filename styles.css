@@ -3110,22 +3110,13 @@ img {
 }
 
 /* ── P19. SECTION DIVIDERS ── */
-.section::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--linen-300) 25%, var(--linen-300) 75%, transparent);
-}
-
-.section:last-of-type::after {
-  display: none;
-}
-
 .section {
   position: relative;
+  border-bottom: 1px solid var(--linen-300);
+}
+
+.section:last-of-type {
+  border-bottom: none;
 }
 
 .section:last-of-type {

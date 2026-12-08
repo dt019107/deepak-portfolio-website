@@ -1525,34 +1525,14 @@ img {
 /* ── .highlight-block ── */
 .highlight-block {
   position: relative;
-  display: inline;
+  display: inline-block;
+  background: var(--blue);
   color: var(--white);
+  border-radius: 12px;
   z-index: 1;
   white-space: nowrap;
-  padding: 0 8px;
-}
-
-.highlight-block::before {
-  content: '';
-  position: absolute;
-  inset: -4px -8px;
-  background: var(--blue);
-  border-radius: 12px;
+  padding: 2px 12px;
   transform: rotate(-1.8deg);
-  z-index: -1;
-  transform-origin: center center;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .highlight-block::before {
-    transform-origin: left center;
-    transform: rotate(-1.8deg) scaleX(0);
-    transition: transform 0.5s var(--ease-out) 0.6s;
-  }
-
-  .highlight-block.is-visible::before {
-    transform: rotate(-1.8deg) scaleX(1);
-  }
 }
 
 /* ── Section eyebrow ── */

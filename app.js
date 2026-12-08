@@ -1910,4 +1910,13 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 })();
 
+// Ensure #page-intro is removed from hit-testing after intro animation completes
+(function initPageIntroCleanup() {
+  const intro = document.getElementById('page-intro');
+  if (!intro) return;
+  const hideIntro = () => { intro.style.display = 'none'; };
+  intro.addEventListener('animationend', hideIntro, { once: true });
+  setTimeout(hideIntro, 1100);
+})();
+
 
