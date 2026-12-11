@@ -5168,21 +5168,21 @@ img[loading="lazy"] {
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
 }
 
-/* Studio Mockups (TriLayer & friendly HR): unified pixel-perfect contain framing */
+/* Studio Mockups (TriLayer & Redi Logistics): unified pixel-perfect contain framing */
 #project-trilayer .projects-img-container,
 [data-theme="dark"] #project-trilayer .projects-img-container {
   padding: 0 !important;
   background: #261042 !important;
 }
 
-#project-friendly-hr .projects-img-container,
-[data-theme="dark"] #project-friendly-hr .projects-img-container {
-  padding: clamp(6px, 1vw, 12px) !important;
-  background: #FFFFFF !important;
+#project-redi-logistics .projects-img-container,
+[data-theme="dark"] #project-redi-logistics .projects-img-container {
+  padding: 0 !important;
+  background: #FAF6EE !important;
 }
 
 #project-trilayer .projects-card-img,
-#project-friendly-hr .projects-card-img {
+#project-redi-logistics .projects-card-img {
   width: 100% !important;
   height: 100% !important;
   max-width: 100% !important;
@@ -5198,15 +5198,15 @@ img[loading="lazy"] {
 }
 
 #project-trilayer:hover .projects-card-img,
-#project-friendly-hr:hover .projects-card-img,
+#project-redi-logistics:hover .projects-card-img,
 [data-theme="dark"] #project-trilayer:hover .projects-card-img,
-[data-theme="dark"] #project-friendly-hr:hover .projects-card-img {
+[data-theme="dark"] #project-redi-logistics:hover .projects-card-img {
   transform: scale(1.03) !important;
   filter: none !important;
 }
 
 [data-theme="dark"] #project-trilayer .projects-card-img,
-[data-theme="dark"] #project-friendly-hr .projects-card-img {
+[data-theme="dark"] #project-redi-logistics .projects-card-img {
   filter: none !important;
 }
 
@@ -10113,7 +10113,7 @@ img[loading="lazy"] {
   #projects-grid-area #project-trilayer,
   #projects-grid-area #project-indigo,
   #projects-grid-area #project-challan,
-  #projects-grid-area #project-friendly-hr {
+  #projects-grid-area #project-redi-logistics {
     min-height: 440px;
     height: auto;
   }
@@ -10151,11 +10151,11 @@ img[loading="lazy"] {
     object-fit: contain;
   }
 
-  #projects-grid-area #project-friendly-hr .projects-img-container {
-    padding: 12px !important;
+  #projects-grid-area #project-redi-logistics .projects-img-container {
+    padding: 0 !important;
   }
 
-  #projects-grid-area #project-friendly-hr .projects-card-img {
+  #projects-grid-area #project-redi-logistics .projects-card-img {
     object-fit: contain !important;
   }
 }
@@ -10171,7 +10171,7 @@ img[loading="lazy"] {
   }
 
   #projects-grid-area #project-trilayer .projects-card-img,
-  #projects-grid-area #project-friendly-hr .projects-card-img {
+  #projects-grid-area #project-redi-logistics .projects-card-img {
     object-fit: contain !important;
   }
 
